@@ -79,6 +79,7 @@ Generates `watermark_evaluation.png` with:
 - Watermark detection accuracy drops significantly with increasing truncation
 - Moderate truncation (~20%) still preserves detectability
 - High truncation (>40%) severely degrades watermark signal
+- Compared to naive detection, watermark-based detection provides statistically stronger signals under mild perturbations.
 
 ---
 
