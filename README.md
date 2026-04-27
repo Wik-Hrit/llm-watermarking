@@ -76,6 +76,9 @@ Generates `watermark_evaluation.png` with:
 - Detection reliable at **z > 4.0** (p < 0.00003) with ~100 tokens
 - Truncation attack degrades detection — below ~50% retention, signal weakens
 - Normal (unwatermarked) text stays near z ≈ 0–1.5
+- Watermark detection accuracy drops significantly with increasing truncation
+- Moderate truncation (~20%) still preserves detectability
+- High truncation (>40%) severely degrades watermark signal
 
 ---
 
